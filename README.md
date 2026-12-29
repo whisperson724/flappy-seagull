@@ -1,7 +1,6 @@
 # Flappy Seagull
 
-Guide a seagull through gaps between pipes. Each pair you clear earns one point.
-As your score rises, the pipes move faster and the gaps narrow.
+Small flappy bird clone with original artwork.
 
 Press **Space**, **Up**, or the **left mouse button** to flap. Use **P** to pause
 or resume, **R** to restart, and **Esc** to quit.
